@@ -1,0 +1,24 @@
+spring:
+  application:
+    name: UserManagementApp
+  devtools:
+    restart:
+      enabled: true
+
+  datasource:
+    url: jdbc:mysql://localhost:3306/nsdb
+    username: root
+    password: Shripad2525
+    driver-class-name: com.mysql.cj.jdbc.Driver
+
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+
+jwt:
+  secret: SHRI2525@#7&Ounjkebu!#%%GHOPQasx&Q
+  expiration: 3600000
+
+
+
